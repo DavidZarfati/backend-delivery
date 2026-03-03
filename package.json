@@ -1,0 +1,25 @@
+{
+  "name": "backend-delivery",
+  "version": "1.0.0",
+  "description": "the backend for the delivery app",
+  "keywords": [
+    "delivery",
+    "backend",
+    "solid"
+  ],
+  "license": "ISC",
+  "author": "David Zarfati",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.18.2"
+  }
+}
